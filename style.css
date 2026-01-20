@@ -1,0 +1,291 @@
+/* Hero Section */
+.bg-image {
+  background-color: #e9f7ef;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.hero-section .hero-container {
+  background-color: #b1e9b4;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding: 3rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-section h1 {
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 1.5rem;
+  font-size: 3rem;
+}
+
+.hero-section p {
+  font-size: 1.25rem;
+  color: #0d1b2a;
+  margin-bottom: 2rem;
+}
+
+.hero-section .btn-primary {
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+}
+
+/* Why Learn HTML Section */
+.why-learn-section {
+  padding: 5rem 1rem;
+  background-color: #e3f2fd;
+  text-align: center;
+}
+
+.why-learn-section .card-container {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding: 3rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.why-learn-section h2 {
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 1.5rem;
+}
+
+.why-learn-section p {
+  font-size: 1.2rem;
+  color: #0d1b2a;
+  margin-bottom: 2rem;
+}
+
+.why-learn-section .btn-primary {
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+}
+
+/* Footer Buttons (Optional Links) */
+footer .footer-links {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+footer .footer-links a {
+  color: #ffffff;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+footer .footer-links a:hover {
+  text-decoration: underline;
+}
+
+
+/* --------------------------
+   Lesson Section Styling
+--------------------------- */
+.lesson-section {
+  background-color: #e8f4fc; /* Light blue background */
+  padding: 5rem 1rem;
+}
+
+.lesson-section .card-container {
+  background-color: #ffffff; /* White card */
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Headings */
+.lesson-section h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.lesson-section h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0d1b2a;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Paragraphs and Lists */
+.lesson-section p,
+.lesson-section ul {
+  font-size: 1.1rem;
+  color: #0d1b2a;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.lesson-section ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* Code Blocks */
+.lesson-section pre {
+  background-color: #f1f5f9;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.lesson-section code {
+  color: #d6336c;
+  font-weight: bold;
+}
+
+/* --------------------------
+   Buttons
+--------------------------- */
+.lesson-section .btn {
+  margin: 0.5rem;
+  padding: 0.7rem 2rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  color: #1b1a1a;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Individual Button Colors */
+.btn-homepage {
+   background-color: #6c757d !important; 
+}
+
+.btn-homepage:hover { background-color: #5a6268; }
+
+.btn-next {
+  background-color: #1565c0 !important;
+}
+
+.btn-next:hover { background-color: #0d47a1; }
+
+.btn-quiz {
+  background-color: #ff9800 !important; 
+}
+
+.btn-quiz:hover { background-color: #fb8c00; }
+
+.btn-download {
+  background-color: #4caf50 !important; 
+}
+
+.btn-download:hover { background-color: #43a047; }
+
+
+
+/* Dashboard Section */
+
+.dashboard-section {
+  min-height: 100vh;
+  padding: 5rem 0;
+}
+
+.dash-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  border: 3px solid transparent;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dash-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  border-color: #1565c0;
+}
+
+.dash-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.dash-card .card-title {
+  font-weight: 700;
+  color: #0d1b2a;
+  font-size: 1.5rem;
+}
+
+.dash-card .card-text {
+  color: #0d1b2a;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Unique border colors for each card */
+.dash-card:nth-child(1) { border-top: 3px solid #1565c0; } /* Lessons */
+.dash-card:nth-child(2) { border-top: 3px solid #ff9800; } /* Quizzes */
+.dash-card:nth-child(3) { border-top: 3px solid #00bfa5; } /* Profile */
+
+/* Logout button */
+.btn-danger {
+  background-color: #d32f2f;
+  color: #fff;
+  padding: 0.7rem 2rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+@media (max-width: 768px) {
+  .dash-card img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+.nav-separator {
+  color: #fff;       /* white vertical line */
+  margin: 0 8px;     /* space around the line */
+  font-weight: 700;  /* slightly bold */
+}
+
+/* Optional hover effect for links */
+.navbar-nav .nav-link:hover {
+  color: #99a0a5;   /* light blue on hover */
+}
+
+/* Add this to your existing style.css file, replacing the previous zoom-on-hover if it exists */
+.lift-and-shadow-on-hover {
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; /* Smooth transitions for movement and shadow */
+    cursor: pointer; /* Indicates interactivity */
+}
+
+.lift-and-shadow-on-hover:hover {
+    transform: translateY(-8px) scale(1.01); /* Lifts the element up by 8px and scales slightly */
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important; /* Expands the shadow (Bootstrap's shadow-lg value) */
+}
+
+
+
+
+
+
+
+
